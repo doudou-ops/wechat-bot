@@ -1,0 +1,13 @@
+{
+  "name": "wechat-bot",
+  "version": "1.0.0",
+  "description": "企业微信/微信机器人 - 自动回复、定时任务、群管理",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": ["wechat", "wework", "bot", "robot", "chatbot"],
+  "author": "豆豆",
+  "license": "MIT"
+}
